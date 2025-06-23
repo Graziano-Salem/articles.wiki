@@ -2,7 +2,8 @@
 
 *A calm, clear, step-by-step guide to surviving VAT audits with confidence (and keeping penalties at bay).*
 
-You open your inbox and there it is: a VAT audit notification. Your stomach drops, your mind races, and your calendar just got wrecked. Here's exactly what to do next (from someone who's been there and lived to tell the tale).
+You open your inbox and there it is: a VAT audit notification. Your stomach drops, your mind races,
+and your calendar just got wrecked. Here's exactly what to do next (from someone who's been there and lived to tell the tale).
 
 ## Step 1: Understand What Type of Audit You're Facing
 
@@ -12,7 +13,10 @@ Not all audits are equal. There are three main types:
 - **[Field Audit](https://www.investopedia.com/terms/f/field-audit.asp)** – On-site inspection by tax officers
 - **Full Audit** – Comprehensive review of returns, transactions, and accounting systems
 
-**Advice:** The notice will specify the period under review, the documents required, and the response timeline. Read it twice. If you need to quickly verify VAT amounts mentioned in the audit notice against your records, tools like [vatcalc.onl](https://vatcalc.onl) can help you instantly cross-reference calculations and spot discrepancies before you respond.
+**Advice:** The notice will specify the period under review, the documents required, and the response timeline. 
+Read it twice. If you need to quickly verify VAT amounts mentioned in the audit notice against your records,
+ tools like [vatcalc.onl](https://vatcalc.onl) can help you instantly cross-reference
+ calculations and spot discrepancies before you respond.
 
 ## Step 2: Organize and Review Your Documents
 
@@ -22,7 +26,9 @@ Before sending anything, audit yourself:
 - **Cross-check:** Make sure what's in your system matches your filed returns  
 - **Flag:** Any inconsistencies (wrong rates, missing invoices, double claims)  
 
-Tools like Dext, Xero, or QuickBooks VAT reportscan speed this up significantly. For quick spot-checks of individual calculations during your review, [vatcalc.onl](https://vatcalc.onl) offers instant VAT calculations at current UK rates—perfect for double-checking suspicious amounts without diving into spreadsheets.
+Tools like Dext, Xero, or QuickBooks VAT reportscan speed this up significantly.
+ For quick spot-checks of individual calculations during your review, [vatcalc.onl](https://vatcalc.onl)
+ offers instant VAT calculations at current UK rates—perfect for double-checking suspicious amounts without diving into spreadsheets.
 
 ## Step 3: Communicate Proactively with Auditors
 
@@ -42,7 +48,10 @@ If you discover errors during prep—correct them before they do:
 - Highlight self-discovered errors transparently in your cover note  
 - Voluntary disclosure often reduces or eliminates penalties  
 
-In some jurisdictions (e.g., UK, Canada), early correction can signal good faith, cutting fines by up to 50%. When calculating corrected amounts for amended returns, use reliable tools like [vatcalc.onl](https://vatcalc.onl) to ensure your revised figures are accurate—getting the math wrong twice would be a costly mistake.
+In some jurisdictions (e.g., UK, Canada), early correction can signal good faith, cutting fines by up to 50%.
+ When calculating corrected amounts for amended returns, use reliable
+ tools like [vatcalc.onl](https://vatcalc.onl) to ensure your revised figures are accurate—getting 
+the math wrong twice would be a costly mistake.
 
 ## Step 5: Build an Audit Trail for Next Time
 
@@ -55,7 +64,8 @@ Whether it went well or not, use the audit to bulletproof your future processes:
 
 ---
 
-A VAT audit can feel overwhelming, but it's also a chance to upgrade your tax hygiene. With calm prep, open communication, and a few smart tools, you can navigate the storm and emerge stronger.
+A VAT audit can feel overwhelming, but it's also a chance to upgrade your tax hygiene. With calm prep,
+ open communication, and a few smart tools, you can navigate the storm and emerge stronger.
 ```
 
 Follow the social links:
